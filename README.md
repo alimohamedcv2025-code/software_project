@@ -10,3 +10,7 @@ UML diagrams for account access, song discovery and playback, playlists, and fav
 - [Sequence Diagram (PDF)](Diagrams/Music_Player_Sequence_Diagram.pdf)
 
 Open a `.drawio.png` file in diagrams.net to edit its diagram.
+
+## Sequence diagram preview
+
+[![Sequence diagram header showing the User stick figure, Music Player Application and Application Database](Diagrams/previews/sequence-user-actor.png)](Diagrams/Music_Player_Sequence_Diagram.pdf)
