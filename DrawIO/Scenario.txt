@@ -1,0 +1,11 @@
+The Music Player Application is a system that allows users to listen to and manage their favorite music.
+
+The user can create an account and log in to the application. After logging in, the user can browse available songs, search for a specific song by its name or artist, and play, pause, or stop a song.
+
+The user can also create playlists, add songs to existing playlists, and remove songs from them.
+
+Each song contains information such as its title, artist, album, and duration.
+
+The application also allows users to mark songs as favorites and view their favorite songs in a separate list.
+
+If the user wants to leave the application, they can simply log out.
